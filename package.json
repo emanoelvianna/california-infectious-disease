@@ -29,7 +29,7 @@
         "promise-polyfill": "8.1.0",
         "fetch": "1.1.0",
         "please-wait": "0.0.5",
-        "angular": "1.5.8",
+        "angular": "1.8.3",
         "angular-animate": "1.5.8",
         "angular-aria": "1.5.8",
         "angular-material": "1.1.1"
